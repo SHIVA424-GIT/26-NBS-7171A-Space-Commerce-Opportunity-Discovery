@@ -1,0 +1,4255 @@
+00:00 five four three two one zero all engine
+00:07 
+
+00:07 Runner liftoff
+00:10 
+
+00:10 [Music]
+00:11 
+
+00:11 humans to Venus so just that episode
+00:14 
+
+00:14 title should presumably be enough to get
+00:18 
+
+00:18 you interested because it is actually
+00:20 
+
+00:20 exactly what it says on the tin we're
+00:22 
+
+00:22 going to be talking mostly about how to
+00:25 
+
+00:25 establish a permanent human presence on
+00:28 
+
+00:28 Venus or more specifically in the
+00:31 
+
+00:31 evolution atmosphere and then we'll
+00:33 
+
+00:33 segue into talking about a new space
+00:36 
+
+00:36 adventure Studio being set up to
+00:38 
+
+00:38 facilitate all of that and our guest is
+00:41 
+
+00:41 the founder and chairman of humans
+00:43 
+
+00:43 tuners Guillermo cell line enjoy
+00:47 
+
+00:47 my name is Rafael rodkin and I'm an
+00:49 
+
+00:49 investor and advisor to space companies
+00:51 
+
+00:51 just as a reminder this podcast is for
+00:54 
+
+00:54 informational purposes only and nothing
+00:56 
+
+00:56 should be taken as investment advice
+00:59 
+
+00:59 this podcast is sponsored by Nano
+01:01 
+
+01:01 avionics a satellite manufacturer
+01:03 
+
+01:03 admission integrator their Technologies
+01:05 
+
+01:05 enabled many space companies worldwide
+01:07 
+
+01:07 to offer services that improve life
+01:09 
+
+01:09 right here on Earth such as providing
+01:12 
+
+01:12 Global connectivity conducting Earth
+01:14 
+
+01:14 observation or contributing to
+01:16 
+
+01:16 scientific discoveries check them out
+01:18 
+
+01:18 and also check out my episode with the
+01:20 
+
+01:20 CEO and co-founder sadly I am not a
+01:24 
+
+01:24 rocket scientist but I'm an alumnus of
+01:26 
+
+01:26 the International Space University
+01:28 
+
+01:28 ISU offers a number of educational
+01:30 
+
+01:30 programs about space worldwide check
+01:33 
+
+01:33 them out at isunet.edu
+01:37 
+
+01:37 and just some final things before we
+01:39 
+
+01:39 start the episode about ourselves
+01:42 
+
+01:42 if you enjoy the podcast please leave us
+01:44 
+
+01:44 a 5 star rating on your favorite podcast
+01:46 
+
+01:46 platforms such as apple or Spotify if
+01:49 
+
+01:49 you want us help expand our work you can
+01:51 
+
+01:51 do so and support us at
+01:53 
+
+01:53 www.patreon.com forward slash space
+01:56 
+
+01:56 business podcast and we'll also put that
+01:58 
+
+01:59 link in the episode notes and lastly you
+02:01 
+
+02:01 can follow us on Twitter at podcast
+02:03 
+
+02:03 underscore space
+02:05 
+
+02:05 hello welcome back everybody to another
+02:07 
+
+02:07 episode of the space business podcast
+02:09 
+
+02:09 now it's episode number 101 because you
+02:13 
+
+02:14 may have noticed the last episode was
+02:15 
+
+02:15 the big episode number 100 which was a
+02:18 
+
+02:18 review of what we've done so far and
+02:20 
+
+02:20 what we may want to do in the future so
+02:21 
+
+02:21 check out that episode as well but now
+02:24 
+
+02:24 it's episode number 101 and our guest is
+02:28 
+
+02:28 actually a second time guest he was on
+02:29 
+
+02:29 before but sort of in a more General
+02:32 
+
+02:32 role a guilla was online who's also a
+02:35 
+
+02:35 colleague of mine at my space VC fund
+02:37 
+
+02:37 e2mc where he's acting as a executive in
+02:40 
+
+02:40 Residence but today he's here to talk
+02:43 
+
+02:43 about
+02:45 
+
+02:45 um something called humans to Venus
+02:46 
+
+02:47 where he is the founder and chairman
+02:49 
+
+02:49 welcome Guillermo thanks for having me
+02:51 
+
+02:51 and by the way congratulations on
+02:53 
+
+02:53 reaching the century mark on the on the
+02:55 
+
+02:55 podcast I still remember when you
+02:57 
+
+02:57 started this a while back it's been it's
+02:59 
+
+02:59 been a wild ride
+03:00 
+
+03:00 it seems like ages ago in the space the
+03:03 
+
+03:03 space sector has certainly God many
+03:06 
+
+03:06 things has happened have happened in the
+03:07 
+
+03:07 space sector this was before this fact
+03:09 
+
+03:09 bubble and everything but yeah that's
+03:11 
+
+03:11 that's a different episode and in the
+03:14 
+
+03:14 end you were on it's been a while since
+03:15 
+
+03:15 you were on I think you were one of the
+03:17 
+
+03:17 earlier guests so also for memory it's
+03:19 
+
+03:19 probably something like two years ago
+03:20 
+
+03:20 again uh back in the day we had a more
+03:24 
+
+03:24 sort of General chat about space in your
+03:26 
+
+03:26 you know previous roles and long time
+03:29 
+
+03:29 experience with quote unquote new space
+03:31 
+
+03:32 as some people call it as you know one
+03:33 
+
+03:33 of the as the original founder of the
+03:35 
+
+03:35 space angels Network and some of your
+03:37 
+
+03:37 other roles
+03:38 
+
+03:38 but today we want to hear about humans
+03:39 
+
+03:39 to Venus what's the what is it what's
+03:42 
+
+03:42 the other way to pitch yeah well and
+03:44 
+
+03:44 thanks for having me I know when I was
+03:45 
+
+03:45 on here last time uh humans to Venus was
+03:48 
+
+03:48 still in what we're calling kind of
+03:49 
+
+03:50 semi-stealth mode and that we were
+03:51 
+
+03:51 talking to people but more in smaller
+03:54 
+
+03:54 one-on-one conversations rather than
+03:56 
+
+03:56 more publicly and that's changed really
+03:58 
+
+03:58 over the last couple of months so uh
+04:01 
+
+04:01 thank you for for having me on and then
+04:03 
+
+04:03 we can chat about this a little bit more
+04:05 
+
+04:05 publicly so humans to Venus at its core
+04:07 
+
+04:07 if I had to boil it down to kind of a
+04:09 
+
+04:09 one sentence thing uh we're a space
+04:12 
+
+04:12 focused Venture studio with a long-term
+04:15 
+
+04:15 investment thesis focused on
+04:19 
+
+04:19 um I guess we call it our B hag our big
+04:21 
+
+04:21 hairy audacious goal of having a
+04:24 
+
+04:24 thousand people living and working in
+04:27 
+
+04:27 the venusian atmosphere by the year
+04:28 
+
+04:28 2050. so I'll kind of stopped there
+04:30 
+
+04:30 because that's a lot to uh to absorb but
+04:33 
+
+04:33 there's certainly um well there are
+04:36 
+
+04:36 several angles to unpack here for sure
+04:38 
+
+04:38 so let's start okay so first thing is
+04:42 
+
+04:42 sort of like I guess obvious question I
+04:44 
+
+04:44 have many other people listening right
+04:46 
+
+04:46 now what happens it's like it's like why
+04:48 
+
+04:48 wieners it's like do you have something
+04:49 
+
+04:49 against Mars which is like sort of the
+04:51 
+
+04:51 typical 11 people want to go to and I
+04:53 
+
+04:53 could like make some joke about like you
+04:55 
+
+04:55 know the book The Beatles mask book
+04:56 
+
+04:56 that's out there
+04:58 
+
+04:58 why Witness
+04:60 
+
+04:60 yeah well I think first of all I think
+05:02 
+
+05:02 we should backtrack a little bit I think
+05:04 
+
+05:04 what's driving everyone involved with
+05:05 
+
+05:05 humans to Venus is a more General
+05:08 
+
+05:08 desire to make Humanity a multi-planet
+05:11 
+
+05:11 species and in order to do that we
+05:14 
+
+05:14 probably need as many choices choices as
+05:17 
+
+05:17 possible or options as possible for
+05:19 
+
+05:19 potential destinations
+05:20 
+
+05:20 so whether that is orbiting space
+05:23 
+
+05:23 stations free-flying space stations
+05:25 
+
+05:25 communities on the lunar surface or on
+05:27 
+
+05:27 the Martian surface that's fine by us we
+05:31 
+
+05:31 just think Venus is specifically the
+05:33 
+
+05:33 Venetian atmosphere is one one of the
+05:36 
+
+05:36 Alternatives that we should be exploring
+05:38 
+
+05:38 and considering
+05:40 
+
+05:40 have nothing against Mars yeah oh okay
+05:43 
+
+05:43 so your original question yeah why Venus
+05:45 
+
+05:45 yeah
+05:46 
+
+05:46 um so so let's backtrack a little bit
+05:48 
+
+05:48 um just to give a little bit of context
+05:50 
+
+05:50 I guess for why I started this I'll kind
+05:53 
+
+05:53 of answer the entrepreneur question
+05:55 
+
+05:55 while answering the Venus question
+05:57 
+
+05:57 um so first of all I've been a lifelong
+06:00 
+
+06:00 I've had a lifelong passion for making
+06:02 
+
+06:02 Humanity a multi-planet species I think
+06:04 
+
+06:04 I've said before publicly right I had
+06:06 
+
+06:06 when I was 11 years old I had a
+06:08 
+
+06:08 recurring dream that I was the commander
+06:10 
+
+06:10 of the first human Colony on Mars and so
+06:13 
+
+06:14 I've kind of spent my entire life
+06:16 
+
+06:16 looking at the ways that it to make
+06:20 
+
+06:20 Humanity a multi-plant species and what
+06:21 
+
+06:21 it would need to happen uh and so in my
+06:25 
+
+06:25 mind it was always you know Moon Mars
+06:27 
+
+06:27 Beyond everything that we've been
+06:28 
+
+06:28 talking about for for a while now
+06:31 
+
+06:31 um but one thing always bothered me
+06:32 
+
+06:32 about
+06:33 
+
+06:33 the permanence of a human presence off
+06:36 
+
+06:36 planet
+06:37 
+
+06:37 and
+06:38 
+
+06:38 just kind of putting myself in the
+06:40 
+
+06:40 position of being one of these people
+06:42 
+
+06:42 that's living on these off-world
+06:43 
+
+06:43 communities and that was the lack of
+06:46 
+
+06:46 gravity and for me that was a problem
+06:49 
+
+06:49 mostly when I thought about this from a
+06:52 
+
+06:52 multi-generational standpoint where
+06:54 
+
+06:54 humans were going to have to be
+06:55 
+
+06:55 somewhere in some off-world community
+06:57 
+
+06:57 and reproduce uh have a next generation
+07:01 
+
+07:01 of of humans and then continue that
+07:03 
+
+07:03 forward and I'm not a doctor I'm not a
+07:06 
+
+07:06 medical professional but I've talked
+07:08 
+
+07:08 with enough to know that the medical
+07:10 
+
+07:10 community even today is not sure if Homo
+07:13 
+
+07:13 sapiens is an animal species could even
+07:15 
+
+07:15 reproduce in less than one g of gravity
+07:17 
+
+07:17 we don't know if we can conceive we
+07:19 
+
+07:19 don't know if we can carry a fetus to
+07:21 
+
+07:21 term we don't know if there's going to
+07:22 
+
+07:22 be birth defects we have no idea and
+07:25 
+
+07:25 hopefully
+07:27 
+
+07:27 we will be able to do that or if there
+07:31 
+
+07:31 are problems the medical community will
+07:32 
+
+07:32 figure out ways around it and we will be
+07:34 
+
+07:34 able to have long-term permanent
+07:36 
+
+07:36 communities in on the lunar surface on
+07:39 
+
+07:39 the Martian surface or in orbit
+07:41 
+
+07:41 but that lack of gravity always bothered
+07:44 
+
+07:44 me uh for for years and years and years
+07:47 
+
+07:47 and years and then about five years ago
+07:49 
+
+07:49 I
+07:51 
+
+07:51 read a paper that was uh kind of
+07:54 
+
+07:54 summarizing some of the findings from
+07:56 
+
+07:56 some of the old Soviet Panera missions
+07:58 
+
+07:58 uh to Venus and it dawned on me as I was
+08:03 
+
+08:03 looking through the the data that yeah
+08:05 
+
+08:05 we should have been looking at Venus
+08:07 
+
+08:07 from a from a gravity standpoint because
+08:08 
+
+08:08 it's similar mass similar size so it has
+08:10 
+
+08:10 similar gravity to Earth it's basically
+08:14 
+
+08:14 98 of Earth's gravity
+08:17 
+
+08:17 um but what hit me in looking at the the
+08:20 
+
+08:20 documents talking about the Venere
+08:22 
+
+08:22 emissions was that uh 50 kilometers off
+08:25 
+
+08:25 the Venetian surface there are
+08:28 
+
+08:28 uh conditions that are conducive to
+08:30 
+
+08:30 human human life
+08:33 
+
+08:33 um actually let's backtrack one of the
+08:34 
+
+08:34 reasons we have not been looking the
+08:36 
+
+08:36 count the the counter to your question
+08:38 
+
+08:38 one of the reasons we have not been
+08:40 
+
+08:40 looking at Venus historically is because
+08:43 
+
+08:43 at the surface Venus is way too hot and
+08:46 
+
+08:46 the pressure isn't too great
+08:49 
+
+08:49 um but that's why this data from the
+08:51 
+
+08:51 Venero emissions kind of stood out to me
+08:52 
+
+08:52 because in the Venetian atmosphere
+08:54 
+
+08:54 there's a band maybe 50 60 kilometers
+08:56 
+
+08:56 off the surface where the atmospheric
+08:59 
+
+08:59 pressure is one atmosphere kind of like
+09:01 
+
+09:01 sea level here on Earth uh temperatures
+09:03 
+
+09:03 roughly like a hot day in the Middle
+09:05 
+
+09:05 East let's say and
+09:08 
+
+09:08 um there's enough atmosphere left above
+09:10 
+
+09:11 you that it provides sufficient
+09:12 
+
+09:12 radiation protection even though you're
+09:13 
+
+09:13 closer to the Sun and don't really have
+09:16 
+
+09:16 a strong magnetic field
+09:18 
+
+09:18 to protect you from radiation so it
+09:20 
+
+09:20 seems like it seems like
+09:22 
+
+09:22 there it's almost like a Goldilocks zone
+09:24 
+
+09:24 you know in about 50 60 kilometers off
+09:27 
+
+09:27 the Venetian surface
+09:29 
+
+09:29 um so I thought well we should be
+09:31 
+
+09:31 looking at why isn't anyone looking at
+09:32 
+
+09:32 that
+09:34 
+
+09:34 um and then kind of looked around poked
+09:36 
+
+09:36 around did some research and it turns
+09:38 
+
+09:38 out NASA had been looking at it a lot of
+09:39 
+
+09:39 people had been looking at it
+09:41 
+
+09:41 um it just hadn't it seemed like it just
+09:44 
+
+09:44 hadn't gained the level of momentum that
+09:48 
+
+09:48 the moon or or Mars had so I guess maybe
+09:51 
+
+09:51 I'll push pause there because I gave you
+09:53 
+
+09:53 way more than you were asking for as far
+09:55 
+
+09:55 as why Venus but the short answer to why
+09:56 
+
+09:56 Venus is similar gravity and 50 60
+09:59 
+
+09:59 kilometers off the Venetian surface the
+10:01 
+
+10:01 rest of the environmental conditions
+10:03 
+
+10:03 seem to be
+10:04 
+
+10:04 uh favorable for human occupation or
+10:07 
+
+10:08 habitation yeah I'm I'm just speculating
+10:11 
+
+10:11 that one simple reason that people then
+10:13 
+
+10:13 haven't looked a lot is that because our
+10:15 
+
+10:15 our being I guess mostly space agency
+10:18 
+
+10:18 focus on exploring otherworlds has
+10:19 
+
+10:19 mostly been started you know places
+10:21 
+
+10:21 where we can go and have scientific
+10:22 
+
+10:22 missions
+10:23 
+
+10:23 and of course you can land a Rover on
+10:25 
+
+10:25 Mars but for the reasons you mentioned
+10:26 
+
+10:26 if you land over on Devolution surface
+10:29 
+
+10:29 it'll I think like the veneer probe
+10:31 
+
+10:31 operated for like half an hour or
+10:33 
+
+10:33 something like that for memory because
+10:34 
+
+10:34 it's 600 degrees centigrade and just not
+10:38 
+
+10:38 not very nice conditions
+10:40 
+
+10:40 and I guess in the past we haven't
+10:41 
+
+10:41 really I I think before Elon there was
+10:44 
+
+10:44 probably only individual people here and
+10:46 
+
+10:46 there who really thought about sort of
+10:48 
+
+10:48 making life
+10:49 
+
+10:50 um Humanity multi-planatory but just
+10:52 
+
+10:52 absolutely right now that that is a a
+10:54 
+
+10:54 goal of many people it seems to make
+10:57 
+
+10:57 perfect sense with that Goldilocks zone
+10:59 
+
+10:59 you're describing and that's actually a
+11:00 
+
+11:00 very important point I just want to make
+11:02 
+
+11:02 sure people understand that we're not
+11:04 
+
+11:04 talking about orbit here right and we're
+11:06 
+
+11:06 really talking about 50 you said 50
+11:07 
+
+11:07 kilometers off the surface so it's um
+11:09 
+
+11:09 yeah it's the same like if you did this
+11:11 
+
+11:11 here on Earth right and um people can
+11:14 
+
+11:14 check out another episode of ours which
+11:15 
+
+11:15 is for our friends at a company called
+11:17 
+
+11:17 space perspective we're going to take
+11:19 
+
+11:19 people in stratospheric balloons
+11:20 
+
+11:20 approximately 40 50 kilometers off the
+11:23 
+
+11:23 surf of the Earth's surface and they
+11:26 
+
+11:26 always make a point of describing that
+11:28 
+
+11:28 you you do have one G gravity there
+11:31 
+
+11:31 right you don't have to deal with
+11:32 
+
+11:32 microgravity because as much fun as it
+11:34 
+
+11:34 is it also of course brings
+11:36 
+
+11:36 brings complications so how would that
+11:39 
+
+11:39 work year more household if we wanted to
+11:41 
+
+11:41 stay because we can't stay on the
+11:43 
+
+11:43 surface because nothing can really
+11:44 
+
+11:44 survive there I mean maybe that other
+11:46 
+
+11:46 than some bacteria that we don't don't
+11:48 
+
+11:48 know about
+11:49 
+
+11:49 how would we sort of realistically
+11:52 
+
+11:52 stay in the atmosphere I mean you can
+11:56 
+
+11:56 imagine the obvious image that now comes
+11:58 
+
+11:58 to my mind is uh Star Wars The Empire
+11:60 
+
+11:60 Strikes uh back and Lando Corinthians
+12:02 
+
+12:02 City in the clouds
+12:04 
+
+12:05 yeah exactly so so first of all
+12:08 
+
+12:08 uh I think part of that
+12:11 
+
+12:11 question was answered a little bit by
+12:13 
+
+12:13 the Venera program because uh the way
+12:16 
+
+12:16 the Soviets got a lot of this data was
+12:18 
+
+12:18 by dropping probes through the
+12:20 
+
+12:20 atmosphere and some of the Venero
+12:22 
+
+12:22 emissions actually floated something a
+12:25 
+
+12:25 probe under a parachute right kind of
+12:27 
+
+12:27 coming down through the through the
+12:29 
+
+12:29 atmosphere so it could linger in the
+12:31 
+
+12:31 Venetian atmosphere
+12:33 
+
+12:33 um
+12:33 
+
+12:33 and if I remember correctly they may be
+12:35 
+
+12:35 even inflated a balloon I think one of
+12:38 
+
+12:38 the Venere missions even inflated a
+12:39 
+
+12:39 balloon in the atmosphere
+12:42 
+
+12:42 um but you're right the surface is
+12:43 
+
+12:43 completely inhospitable I think the
+12:45 
+
+12:45 longest one of the vanilla emissions
+12:47 
+
+12:47 probes on the surface lasted I think was
+12:49 
+
+12:49 like two hours but really they just got
+12:51 
+
+12:51 a couple of images and that was it
+12:54 
+
+12:54 um
+12:55 
+
+12:55 so how would this happen so again
+12:57 
+
+12:57 keeping in mind I'm not a scientist and
+12:59 
+
+12:59 I'm not an engineer but I've talked with
+13:00 
+
+13:00 a lot of scientists and Engineers
+13:03 
+
+13:03 um
+13:03 
+
+13:03 one of the things that is interesting
+13:06 
+
+13:06 about the Venetian atmosphere is that
+13:08 
+
+13:08 it's mostly CO2 and it's very thick
+13:12 
+
+13:12 which means that if you need to float
+13:15 
+
+13:15 something in the atmosphere let's say at
+13:18 
+
+13:18 50 kilometers you need just like the
+13:21 
+
+13:21 atmosphere here on Earth you need a
+13:22 
+
+13:22 lifting gas right something that would
+13:24 
+
+13:24 that would hold it at that at that
+13:26 
+
+13:26 altitude now here on Earth in order to
+13:29 
+
+13:29 lift a body into the atmosphere let's
+13:32 
+
+13:32 say under a balloon we use either hot
+13:35 
+
+13:35 air we take our normal breathable
+13:37 
+
+13:37 atmosphere and we heat it or we use a
+13:40 
+
+13:40 lighter than atmosphere
+13:42 
+
+13:42 gas such as helium or hydrogen it turns
+13:46 
+
+13:46 out that the atmosphere in uh on Venus
+13:49 
+
+13:49 is so thick that our normal breathable
+13:53 
+
+13:53 air 80 nitrogen 20 oxygen would actually
+13:57 
+
+13:57 float in that atmosphere so if you think
+13:60 
+
+13:60 about this theoretically you could have
+14:02 
+
+14:02 a platform
+14:04 
+
+14:04 uh and let's say a flat platform and put
+14:07 
+
+14:07 a dome over it and pump the Dome full of
+14:10 
+
+14:10 our normal breathable air and that
+14:13 
+
+14:13 theoretically should float roughly at 50
+14:16 
+
+14:16 or 60 kilometers in the Venetian
+14:18 
+
+14:18 atmosphere
+14:19 
+
+14:19 um so as you can imagine with something
+14:20 
+
+14:20 like that not being an engineer or or a
+14:23 
+
+14:23 scientist I have to rely on Experts for
+14:25 
+
+14:25 that and some of the experts that we
+14:27 
+
+14:27 relied on for this are for example since
+14:29 
+
+14:29 you mentioned space perspective Jane
+14:31 
+
+14:31 Poynter and tabored McCallum were at
+14:33 
+
+14:33 space perspective because they do this
+14:34 
+
+14:34 for a living right and there are plenty
+14:38 
+
+14:38 of other scientists out there who have
+14:39 
+
+14:39 looked at this and run the numbers
+14:42 
+
+14:42 um and so some of the proposed missions
+14:45 
+
+14:45 to Venus would be to take something
+14:47 
+
+14:47 that's uh got an inflatable uh structure
+14:50 
+
+14:50 and you fill it with some of our normal
+14:52 
+
+14:52 Earth breathable air and see how it
+14:55 
+
+14:55 would float with lifting properties
+14:56 
+
+14:56 would be like in in the producing
+14:58 
+
+14:58 atmosphere but you're right at the end
+14:59 
+
+14:59 of the day it does end up looking like
+15:00 
+
+15:00 one of the cloud cities from from Star
+15:03 
+
+15:03 Wars that which let's all agree is a
+15:05 
+
+15:05 huge argument in favor of this project
+15:06 
+
+15:06 really well you know it's interesting
+15:09 
+
+15:09 since this is a space business podcast
+15:11 
+
+15:11 right
+15:12 
+
+15:12 uh and they're probably a lot of your
+15:14 
+
+15:14 listeners are also entrepreneurs
+15:17 
+
+15:17 this does present for me us and the
+15:20 
+
+15:20 founding team a double-edged sword
+15:22 
+
+15:23 because on the one hand yeah it's cool
+15:25 
+
+15:25 and it's potentially doable and provides
+15:27 
+
+15:27 this long-term Vision on the other hand
+15:29 
+
+15:29 you run the risk of not being taken
+15:31 
+
+15:31 seriously right because you run the risk
+15:34 
+
+15:34 of being a Sci-Fi project uh or or uh
+15:38 
+
+15:38 you know a lucasfilm project rather than
+15:41 
+
+15:41 a serious
+15:44 
+
+15:44 um Endeavor worthy of yeah over time and
+15:47 
+
+15:47 things like that
+15:48 
+
+15:48 okay let's take a step back and sort of
+15:49 
+
+15:50 I think I know the answer
+15:51 
+
+15:51 um you want to give me but given you
+15:53 
+
+15:53 also your long-standing history as a
+15:54 
+
+15:54 space investor entrepreneur and just
+15:56 
+
+15:56 member of the space ecosystem don't you
+15:58 
+
+15:58 think the fact that
+15:59 
+
+15:59 just having some Grand Vision in the
+16:01 
+
+16:01 background which arguably space access
+16:03 
+
+16:03 with going to Mars but then you have
+16:06 
+
+16:06 potentially extremely profitable steps
+16:08 
+
+16:08 on the way like a usable launch business
+16:10 
+
+16:10 or satellite qualification system isn't
+16:13 
+
+16:13 that the best of all worlds because I
+16:14 
+
+16:14 mean the Grand Vision allows you to do
+16:15 
+
+16:15 certain things right like yes it may
+16:17 
+
+16:17 actually make it more difficult to
+16:19 
+
+16:19 attract investors although you arguably
+16:22 
+
+16:22 I would argue would get some investors
+16:23 
+
+16:23 just because of that maybe not a
+16:25 
+
+16:25 majority but some of you will get
+16:26 
+
+16:26 because of that but also in terms of
+16:28 
+
+16:28 Staff your team right I mean it's just
+16:30 
+
+16:30 it's completely different if you're
+16:31 
+
+16:32 working towards you know going to Mars
+16:34 
+
+16:34 or going to Venus then it's like oh
+16:36 
+
+16:36 you're you're working your vision is to
+16:38 
+
+16:38 establish a global satcom consolation
+16:40 
+
+16:40 however important that may be as well I
+16:42 
+
+16:42 I think you're right uh timing wise
+16:45 
+
+16:45 because I think even as recently as
+16:47 
+
+16:47 maybe five years ago that wouldn't have
+16:49 
+
+16:49 been the case
+16:50 
+
+16:50 um as you know for example
+16:53 
+
+16:53 um I I previously served on the board of
+16:55 
+
+16:55 a company called Deep Space Industries
+16:57 
+
+16:57 which was originally bounded on the idea
+16:58 
+
+16:58 of asteroid mining which was another one
+17:01 
+
+17:01 of these long-term Grand Visions
+17:05 
+
+17:05 um even when they founded it they
+17:06 
+
+17:06 figured it they would actually get to
+17:07 
+
+17:07 mine Asteroids for another 20 or 30
+17:09 
+
+17:09 years
+17:11 
+
+17:11 um and that was exactly that Grand
+17:14 
+
+17:14 Vision was exactly what you what you
+17:16 
+
+17:16 just described it it allowed them to
+17:17 
+
+17:17 bring in some investors it allowed them
+17:19 
+
+17:19 to bring in staff especially
+17:22 
+
+17:22 um it just made it very difficult to
+17:24 
+
+17:24 manage on a day-to-day basis because you
+17:26 
+
+17:26 couldn't do asteroid mining 10 years ago
+17:28 
+
+17:28 sure
+17:29 
+
+17:29 um I I think today with the success
+17:32 
+
+17:32 since you mentioned SpaceX with the
+17:34 
+
+17:34 success that SpaceX has had in pushing a
+17:37 
+
+17:37 lot of this I think it does allow space
+17:41 
+
+17:41 entrepreneurs to have grander visions
+17:44 
+
+17:44 and get away with it and be taken more
+17:47 
+
+17:47 seriously as long as they have a
+17:49 
+
+17:49 realistic a reasonable near-term
+17:52 
+
+17:52 business model and a reasonable path for
+17:54 
+
+17:54 how to get from today to that long-term
+17:56 
+
+17:56 Vision I think that's also since I was
+17:58 
+
+17:58 getting the example with ESI I think
+17:60 
+
+17:60 that's also why we're seeing a research
+18:02 
+
+18:02 Resurgence for example of asteroid
+18:04 
+
+18:04 mining companies because I know even you
+18:06 
+
+18:06 and I at e20c we've seen a few pitches
+18:08 
+
+18:08 already for asteroids and companies
+18:10 
+
+18:11 and I think that's what's allowing them
+18:12 
+
+18:12 to do that and honestly I think that's
+18:14 
+
+18:14 one of the
+18:15 
+
+18:15 um
+18:16 
+
+18:16 biggest effects of Elon and SpaceX that
+18:19 
+
+18:19 not a lot of people talk about is is
+18:21 
+
+18:21 just giving credibility to these what
+18:25 
+
+18:25 used to be called you know wild-eyed
+18:26 
+
+18:26 space
+18:28 
+
+18:28 freaks you know now they're being
+18:30 
+
+18:30 considered legitimate entrepreneurs even
+18:32 
+
+18:32 though they have you know in incredible
+18:34 
+
+18:34 long-term visions and I think it's great
+18:36 
+
+18:36 just so you are allowed now to have an
+18:38 
+
+18:38 audacious vision and and by the way
+18:39 
+
+18:39 asteroid mining so one of the recent
+18:41 
+
+18:41 episodes is with Matt gallek from
+18:44 
+
+18:44 astroforge I encourage people to check
+18:46 
+
+18:46 that out as well for you know a grand
+18:48 
+
+18:48 Grand Vision so yeah you can have an
+18:50 
+
+18:50 audacious Vision um but yes just to be
+18:52 
+
+18:52 clear I think we all agree people then
+18:54 
+
+18:54 in order to keep a business build the
+18:55 
+
+18:55 business and keep it running you still
+18:56 
+
+18:56 need to have a road map where you can
+18:58 
+
+18:58 make money along the way and your
+18:60 
+
+18:60 investors believe you can make money
+19:01 
+
+19:01 along the way but actually I guess
+19:04 
+
+19:04 that's a nice segue into how we can
+19:06 
+
+19:06 potentially make money sort of with the
+19:09 
+
+19:09 Grand Vision of going to Venus and we
+19:11 
+
+19:11 sort of started talking about a little
+19:12 
+
+19:12 bit indirectly because we started
+19:14 
+
+19:14 talking about you know gravity and
+19:16 
+
+19:16 atmosphere and all of this I mean
+19:18 
+
+19:18 effectively once we set the goal that we
+19:20 
+
+19:20 want to establish a presence and
+19:22 
+
+19:22 evolution atmosphere almost the next
+19:24 
+
+19:24 step is I guess we have to determine
+19:26 
+
+19:26 what is the technology stack we need for
+19:29 
+
+19:29 that right and which then may present
+19:31 
+
+19:31 business opportunities so let's let's
+19:34 
+
+19:34 just talk through that like the the key
+19:36 
+
+19:36 what would you think the key elements of
+19:38 
+
+19:38 the technology stack are and let me just
+19:40 
+
+19:41 kick off with one and then you feel free
+19:42 
+
+19:42 to kind of go where you want to go with
+19:45 
+
+19:45 the others
+19:46 
+
+19:46 um I guess one basic question I had is
+19:47 
+
+19:47 about transport
+19:49 
+
+19:49 I guess this is technically
+19:51 
+
+19:51 interplanetary transport so you know
+19:53 
+
+19:53 assuming something like Starship works
+19:54 
+
+19:54 that rather than going to mass it could
+19:56 
+
+19:56 also go to Venus
+19:57 
+
+19:57 I'm assuming I'm I must admit I should
+19:60 
+
+19:60 notice but I don't even know how how
+20:01 
+
+20:01 long does it take to go to Venus oh
+20:03 
+
+20:03 right so first of all let me answer that
+20:05 
+
+20:05 question first because I left that out
+20:07 
+
+20:07 of my answer to your first question of
+20:09 
+
+20:09 why Venus uh another huge
+20:13 
+
+20:13 um advantage to Venus is it's so much
+20:15 
+
+20:15 closer to Earth than uh Mars or any
+20:19 
+
+20:19 other planet
+20:20 
+
+20:20 um and our orbits are much more similar
+20:23 
+
+20:23 than uh Mars and Earth's so as you
+20:28 
+
+20:28 probably already know just from watching
+20:29 
+
+20:29 some of these launches um because of
+20:31 
+
+20:32 Mars's highly elliptical orbit
+20:35 
+
+20:35 um there are times where the two planets
+20:37 
+
+20:37 are very close together and there are
+20:38 
+
+20:38 times where we're very far apart and
+20:40 
+
+20:41 that that that
+20:42 
+
+20:42 um conjunction happens every 26 months
+20:45 
+
+20:45 and that's why every 26 months there's
+20:47 
+
+20:47 like a two-week window where everyone's
+20:49 
+
+20:49 launching everything they can to go to
+20:50 
+
+20:50 Mars whereas Venus is uh orbit is much
+20:54 
+
+20:54 more similar to Earth's and therefore
+20:57 
+
+20:57 it presents a lot more potential launch
+20:60 
+
+20:60 opportunities you can almost launch just
+21:02 
+
+21:02 about any time so for example now I'm
+21:04 
+
+21:04 not going to get the numbers right and
+21:06 
+
+21:06 some someone in your audience is going
+21:07 
+
+21:07 to skewer me for not knowing the exact
+21:08 
+
+21:08 numbers but it's something like if you
+21:11 
+
+21:11 hit that that conjunction window for
+21:13 
+
+21:13 Mars let's say the transport
+21:15 
+
+21:15 um the time is like six months and if
+21:17 
+
+21:17 you miss it it's like 12 months or more
+21:19 
+
+21:19 uh it's it's a big it's a big cost if
+21:23 
+
+21:23 you miss that window as opposed to
+21:24 
+
+21:24 convenience if you hit it it's like four
+21:27 
+
+21:27 months and if you miss it it's like six
+21:28 
+
+21:28 months you know so it all averages out
+21:31 
+
+21:31 much much easier now that's important
+21:34 
+
+21:34 from a
+21:36 
+
+21:36 operations perspective but it's
+21:38 
+
+21:38 important from a cost perspective
+21:40 
+
+21:40 obviously because you don't require as
+21:42 
+
+21:42 much time to get there most importantly
+21:44 
+
+21:44 for something like humans to Venus it's
+21:46 
+
+21:46 important from a safety standpoint
+21:47 
+
+21:47 because uh one of the highest risks for
+21:50 
+
+21:50 uh human space flight interplanetary
+21:53 
+
+21:53 human space flight is the exposure to
+21:56 
+
+21:56 radiation during the flight
+21:58 
+
+21:58 so the less time you can spend going
+22:01 
+
+22:01 from one planet to the other is is much
+22:04 
+
+22:04 better for you especially if you're
+22:05 
+
+22:05 going to Venus where you're getting
+22:06 
+
+22:06 closer to the Sun and getting exposed to
+22:08 
+
+22:08 more radiation
+22:10 
+
+22:10 so anyway so that was an important Point
+22:13 
+
+22:13 um so your question though more about
+22:14 
+
+22:14 the technology stack and all that maybe
+22:16 
+
+22:16 let's backtrack a little bit more since
+22:17 
+
+22:17 I brought up DSi
+22:19 
+
+22:19 um one of the CEOs at DSi is now
+22:23 
+
+22:23 um founder and CEO of orbit fabric I
+22:26 
+
+22:26 named Daniel Faber I can't remember if
+22:28 
+
+22:28 you had Daniel on the podcast yes yes he
+22:30 
+
+22:30 was one of the early guests he was a
+22:31 
+
+22:31 little bit before you even yeah yeah
+22:33 
+
+22:33 that's what I figured so one of the
+22:35 
+
+22:35 things I really liked about Daniel
+22:36 
+
+22:36 um which he did at um at DSi and he's
+22:40 
+
+22:40 doing again an orbit app is exactly what
+22:42 
+
+22:42 what you just said he does that exercise
+22:43 
+
+22:44 where he looks at the long-term vision
+22:45 
+
+22:45 and creates the technology roadmap that
+22:47 
+
+22:47 it takes to get from today to that end
+22:50 
+
+22:50 goal and then he tries finding something
+22:52 
+
+22:52 on that technology roadmap that today
+22:53 
+
+22:53 can can make money or be a viable
+22:56 
+
+22:56 business
+22:57 
+
+22:57 um and for something like humans to
+22:59 
+
+22:59 Venus we're going to have to do the same
+22:60 
+
+22:60 thing so since I mentioned that wasn't
+23:02 
+
+23:02 uh I'm not a technical person one of the
+23:04 
+
+23:04 first things I had to do was find a
+23:06 
+
+23:06 technical co-founder so uh almost
+23:09 
+
+23:09 specifically to do exactly that exercise
+23:10 
+
+23:10 that you just mentioned so I brought in
+23:14 
+
+23:14 um a friend of mine Khalid al-ali who is
+23:18 
+
+23:18 from Qatar but he spent a lot of time in
+23:21 
+
+23:21 the U.S he got his all his degrees from
+23:23 
+
+23:23 U.S universities and he worked at Nasa
+23:25 
+
+23:25 and did startup in Silicon Valley
+23:29 
+
+23:29 so he knows a lot of this stuff and he
+23:32 
+
+23:32 can perform the exercise that that you
+23:35 
+
+23:35 mentioned
+23:36 
+
+23:36 um so what we did initially when we came
+23:38 
+
+23:38 up with that b hag of a thousand people
+23:40 
+
+23:40 in the Venetian Atmosphere by the year
+23:41 
+
+23:41 2050 is we created a high level
+23:44 
+
+23:44 ops plan what would it look like
+23:46 
+
+23:46 starting from 2050 if we had to get a
+23:48 
+
+23:48 thousand people there what would the
+23:50 
+
+23:50 next 30 Years look like very very high
+23:52 
+
+23:52 level you know how many missions would
+23:54 
+
+23:54 we have to do uh things like that and it
+23:57 
+
+23:57 turns out even at a high level if you
+23:59 
+
+23:59 looked at it
+24:00 
+
+24:00 it seems extremely doable which is the
+24:02 
+
+24:02 scary part
+24:04 
+
+24:04 um you know the first 10 years are
+24:06 
+
+24:06 really going to be spent on learning
+24:08 
+
+24:08 more about the planet doing more science
+24:09 
+
+24:09 missions doing some tech demo missions
+24:11 
+
+24:11 things like that you're not going to be
+24:12 
+
+24:12 sending humans to Venus excuse me in the
+24:16 
+
+24:16 next you know 10 years but
+24:19 
+
+24:19 um but you you will need to send
+24:22 
+
+24:22 um probes and Tech demos uh out there in
+24:26 
+
+24:26 large part to determine to refine the
+24:29 
+
+24:29 technology roadmap that you're asking
+24:31 
+
+24:31 about it right and then it accelerates
+24:33 
+
+24:33 in the middle 20 years and then
+24:35 
+
+24:35 obviously the bulk of emissions get done
+24:36 
+
+24:36 in the last 10 years
+24:38 
+
+24:38 um and so you mentioned Transportation
+24:40 
+
+24:40 so that is the that was one of the keys
+24:44 
+
+24:44 as we were doing this is we realized as
+24:45 
+
+24:45 you did the ops plan the key was going
+24:47 
+
+24:47 to be having a reliable transportation
+24:49 
+
+24:49 system
+24:50 
+
+24:50 um that could get get all these missions
+24:52 
+
+24:52 from Earth to
+24:55 
+
+24:55 um to Venus and yes we use Starship as a
+24:58 
+
+24:59 as a kind of a placeholder for any other
+25:02 
+
+25:02 any other transportation system that
+25:04 
+
+25:04 make may arise over the next 30 Years
+25:07 
+
+25:07 um and even with that we figured even if
+25:09 
+
+25:09 if SpaceX the schedule that Elon put out
+25:12 
+
+25:12 for Starship even in fact slips 10 years
+25:15 
+
+25:15 it's still doable within the next 30
+25:17 
+
+25:17 Years
+25:18 
+
+25:18 um to do this
+25:20 
+
+25:20 um and uh and to answer your implied
+25:23 
+
+25:23 question we have had some informal
+25:26 
+
+25:26 discussions with with SpaceX and
+25:28 
+
+25:28 Starship could be we believe it could be
+25:31 
+
+25:32 repurposed for going to Venus instead of
+25:34 
+
+25:34 going to Mars
+25:36 
+
+25:36 um but as everyone can imagine
+25:38 
+
+25:38 um Elon controls Starship and Elon has
+25:41 
+
+25:41 not yet looked at the viability of
+25:43 
+
+25:44 taking it from Starship from from Mars
+25:46 
+
+25:46 to Venus but it does seem doable so
+25:49 
+
+25:49 related question I think on
+25:51 
+
+25:51 um sort of your big Vision does the the
+25:55 
+
+25:55 goal of taking or sort of taking off of
+25:57 
+
+25:57 establishing a human presence terms of
+25:59 
+
+25:59 and you're just using the round number
+26:01 
+
+26:01 of a thousand humans in evolution
+26:03 
+
+26:03 atmosphere in order to enable that in a
+26:05 
+
+26:05 you know I suppose sustained way have
+26:08 
+
+26:08 you guys made any calculations just even
+26:10 
+
+26:10 rough calculations of how much tonnage
+26:12 
+
+26:12 is needed to do that same way that Elon
+26:15 
+
+26:15 and his team have done that for Mars to
+26:17 
+
+26:17 establish a city on Mars uh no we didn't
+26:21 
+
+26:21 we have not run numbers to that Detail
+26:24 
+
+26:24 no okay I'm fine I mean that certainly
+26:27 
+
+26:27 would be interesting at some point in
+26:28 
+
+26:28 time just to understand the sort of the
+26:29 
+
+26:29 size of the task and then of course that
+26:31 
+
+26:31 translates back into
+26:33 
+
+26:33 into money as well
+26:35 
+
+26:35 sort of more or less directly but let's
+26:38 
+
+26:38 but I mean we did look at it from the
+26:39 
+
+26:39 standpoint of number of number of
+26:41 
+
+26:41 flights that we thought we would need
+26:43 
+
+26:43 like number of Starship flights we
+26:44 
+
+26:44 thought we would meet
+26:46 
+
+26:46 um and again that's where it was just
+26:48 
+
+26:48 one of these exercises where you know
+26:50 
+
+26:50 you start off with okay maybe we need
+26:52 
+
+26:53 let's just say 10 flights and then
+26:55 
+
+26:55 you're like to be safe let's call it 20
+26:57 
+
+26:57 flights and then well then let's just
+26:60 
+
+26:60 round it up to 50 flights you know and
+27:02 
+
+27:02 and it's still the numbers still seemed
+27:04 
+
+27:04 to make sense
+27:05 
+
+27:05 um and I think that's the issue by the
+27:08 
+
+27:08 way of with any of these uh long-term
+27:11 
+
+27:11 visions of making Humanity a
+27:13 
+
+27:13 multi-planet species I don't think if
+27:16 
+
+27:16 you dig into it I don't think it's a
+27:18 
+
+27:18 it's a technical technical hurdles we
+27:21 
+
+27:21 need to get past and or it just seems to
+27:24 
+
+27:24 be just um you know finding the right
+27:26 
+
+27:26 motivation to put everything together
+27:28 
+
+27:28 put the technology and the people and
+27:30 
+
+27:30 the resources and the finances together
+27:32 
+
+27:32 otherwise it's all doable yeah yeah
+27:35 
+
+27:35 there's no sort of known we're not
+27:37 
+
+27:37 violent adding lots of physics I guess
+27:39 
+
+27:39 exactly big jump in in technology that's
+27:43 
+
+27:43 still required for what we know exactly
+27:46 
+
+27:46 let's come back I'm so let's come back
+27:47 
+
+27:47 to the technology stack so um okay so I
+27:50 
+
+27:50 guess we answered the transport question
+27:51 
+
+27:51 that you know Vehicles like Starship
+27:53 
+
+27:53 that's basically soft we know how to go
+27:55 
+
+27:55 to Venus and it's going to be large
+27:56 
+
+27:56 College available if all goes well I
+27:58 
+
+27:58 mean there's always the other stuff you
+27:59 
+
+27:59 would need if you want to have humans
+28:00 
+
+28:00 living there especially living in a in a
+28:03 
+
+28:03 sustained way and not sort of like
+28:05 
+
+28:05 dipping in and out so I'm gonna throw
+28:07 
+
+28:07 out in a particular order and then you
+28:09 
+
+28:09 can feel free to address which ones you
+28:11 
+
+28:11 think are the more important ones of
+28:12 
+
+28:12 them or all of them um energy life
+28:15 
+
+28:15 support white which translates into work
+28:17 
+
+28:17 as energy as part of our support but
+28:18 
+
+28:18 stuff like you know food water like
+28:22 
+
+28:22 where would we get the water from
+28:24 
+
+28:24 um
+28:24 
+
+28:24 um a breathable air some Beyond life
+28:27 
+
+28:27 support I guess we want to have
+28:28 
+
+28:28 communications capability but I think we
+28:30 
+
+28:30 know how to do that deep space
+28:33 
+
+28:33 um radiation protection
+28:35 
+
+28:35 um I'm sure there's some other stuff I'm
+28:37 
+
+28:37 forgetting now well so I think first of
+28:39 
+
+28:39 all everything you just mentioned
+28:40 
+
+28:40 generically
+28:42 
+
+28:42 um any space mission is going to need
+28:44 
+
+28:44 any all of that right
+28:46 
+
+28:47 um so so as far as specific to Venus
+28:49 
+
+28:49 though if you think about what we're
+28:50 
+
+28:50 talking about
+28:53 
+
+28:53 um there are several things that are
+28:55 
+
+28:55 peculiar specific to to Venus
+28:57 
+
+28:57 um number one is even the fact that
+29:00 
+
+29:00 we're talking about this being a
+29:02 
+
+29:02 floating
+29:03 
+
+29:03 um Community uh or habitat in in the
+29:07 
+
+29:07 atmosphere
+29:08 
+
+29:08 that's going to be unique anywhere in
+29:09 
+
+29:09 the solar system other than on earth
+29:11 
+
+29:11 right so we're going to have to develop
+29:13 
+
+29:13 technologies that would float
+29:16 
+
+29:16 sorry let me preface that because I saw
+29:18 
+
+29:18 you make a make a thoughtful uh uh look
+29:22 
+
+29:22 um as far as human uh human flights
+29:25 
+
+29:25 right because there are other I was
+29:27 
+
+29:27 gonna say I'm sorry pedantic um I think
+29:30 
+
+29:30 given the atmosph the atmosphere that's
+29:32 
+
+29:32 if you could probably Float On Titan as
+29:34 
+
+29:34 well but yeah exactly that's very far
+29:36 
+
+29:36 away and we don't have to flow that
+29:37 
+
+29:37 Titan because the surface is actually
+29:39 
+
+29:39 completely in inhabitable from what we
+29:41 
+
+29:41 know yeah yeah and as soon as I said
+29:43 
+
+29:43 something remark as soon as soon as I
+29:46 
+
+29:46 said that and I saw your face change I
+29:47 
+
+29:47 knew you were thinking that
+29:49 
+
+29:49 um yeah so for example anything since
+29:51 
+
+29:51 the first thing that came to mind
+29:53 
+
+29:53 earlier for you was Star Wars The
+29:54 
+
+29:54 Floating cities you know I think any any
+29:57 
+
+29:57 you know trying to set up a floating
+29:59 
+
+29:59 habitat uh for humans is going to be
+30:02 
+
+30:02 developing kinds of technologies that
+30:04 
+
+30:04 that we don't currently we're not
+30:05 
+
+30:05 currently exploring as far as Mars or
+30:07 
+
+30:07 the moon or something like that which
+30:09 
+
+30:09 again is why we've been talking to folks
+30:10 
+
+30:10 like um space perspective uh here on
+30:13 
+
+30:13 Earth the other thing is going to be
+30:15 
+
+30:15 thinking about
+30:17 
+
+30:17 um the CO2 atmosphere so we're going to
+30:21 
+
+30:21 have to figure out how to uh do that on
+30:23 
+
+30:23 at scale now we the nice thing again we
+30:26 
+
+30:26 don't have to violate the laws of
+30:28 
+
+30:28 physics or anything we have technology
+30:29 
+
+30:29 here on Earth today that converts CO2
+30:32 
+
+30:32 into breathable air the scuba divers has
+30:33 
+
+30:33 been using rebreathers for years
+30:36 
+
+30:36 um so it's a matter of just kind of
+30:37 
+
+30:38 changing
+30:39 
+
+30:39 um you know making changes to adapt it
+30:41 
+
+30:41 to to scale at a large scale habitat
+30:44 
+
+30:44 likewise the sulfuric acid clouds which
+30:48 
+
+30:48 is obviously a big negative for for us
+30:50 
+
+30:50 on Venus but we have materials here on
+30:54 
+
+30:54 Earth today that can withstand sulfuric
+30:56 
+
+30:56 acid the most common of these is Teflon
+30:58 
+
+30:58 so again it's not like we've got to
+31:01 
+
+31:01 develop a warp drive or or violate the
+31:03 
+
+31:03 laws of physics we have a lot of the
+31:05 
+
+31:05 Technologies available today but it is
+31:08 
+
+31:08 going to require
+31:09 
+
+31:09 productizing them or kind of changing
+31:11 
+
+31:11 them in ways that we can use in Venus
+31:14 
+
+31:14 I think those are going to be the
+31:16 
+
+31:16 biggest ones uh radiation protection I
+31:18 
+
+31:18 think 50 50 60 kilometers in the
+31:20 
+
+31:20 Venetian atmosphere we should be okay uh
+31:22 
+
+31:23 the big one is energy as you mentioned
+31:25 
+
+31:25 uh the nice thing for for us
+31:29 
+
+31:29 um Venus is being closer to the sun we
+31:31 
+
+31:31 can much more easily and efficiently
+31:34 
+
+31:34 extract solar energy for the habitat
+31:37 
+
+31:37 um or I call it habitat the community
+31:40 
+
+31:40 um but your floating city your Star Wars
+31:42 
+
+31:42 floating city
+31:44 
+
+31:44 um you know the other big thing
+31:45 
+
+31:45 obviously will be food because it's
+31:47 
+
+31:47 there's not We're not gonna be on land
+31:48 
+
+31:48 where we can kind of put things in the
+31:51 
+
+31:51 in the ground and hope that they grow
+31:52 
+
+31:52 then again we're not sure what what's
+31:55 
+
+31:55 going to grow on Mars and nothing's
+31:56 
+
+31:56 going to grow on the moon so
+31:59 
+
+31:59 um there's and and and you and I are
+32:00 
+
+32:00 familiar with with folks here on Earth
+32:02 
+
+32:02 that are developing ways of of creating
+32:04 
+
+32:04 food so
+32:06 
+
+32:06 um so I think the the the you know the
+32:09 
+
+32:09 Venetian Community is going to have all
+32:11 
+
+32:11 of the problems or issues that all the
+32:13 
+
+32:13 other communities are going to have plus
+32:14 
+
+32:14 the specific ones having to do with
+32:16 
+
+32:16 being and floating in the atmosphere
+32:18 
+
+32:18 dealing with the CO2 atmosphere and
+32:20 
+
+32:20 dealing with the sulfuric acid clouds
+32:23 
+
+32:23 and and I have to plead ignorance on
+32:25 
+
+32:25 um uh water so on the moon and Mars we
+32:27 
+
+32:27 know that it's basically Eisen this
+32:29 
+
+32:29 water ice right where do we get the
+32:31 
+
+32:31 water from on the vehicles atmosphere
+32:34 
+
+32:34 and I had to learn this from my
+32:35 
+
+32:35 scientist friends um you can convert it
+32:37 
+
+32:37 from the sulfuric acid
+32:39 
+
+32:39 um clouds really oh interesting okay
+32:42 
+
+32:42 okay good and then so so that's the
+32:45 
+
+32:45 technology stack and so the good news is
+32:48 
+
+32:48 it seems to be the game we're not
+32:49 
+
+32:49 violating any laws of physics it seems
+32:51 
+
+32:51 to be all there is that also where you
+32:52 
+
+32:52 see some of the kind of going back to
+32:54 
+
+32:54 the business and space business podcast
+32:56 
+
+32:56 is this where you see some of the
+32:58 
+
+32:58 potential business opportunities that
+33:00 
+
+33:00 the technology stack gets sort of like
+33:02 
+
+33:02 more developed more refined for the
+33:05 
+
+33:05 evolution application yeah well maybe
+33:08 
+
+33:08 um I'll take that question and segue
+33:09 
+
+33:09 into our business model right
+33:12 
+
+33:12 um because you know when you've got this
+33:14 
+
+33:14 long-term vision and again this was a
+33:16 
+
+33:16 lesson learned from the DSi days from
+33:18 
+
+33:18 Deep Space Industries day
+33:20 
+
+33:20 um when when you've got these long-term
+33:21 
+
+33:21 vision and you're an entrepreneur and
+33:23 
+
+33:23 you create a business today that has
+33:25 
+
+33:25 that long-term Vision the odds of that
+33:28 
+
+33:28 company actually achieving that
+33:30 
+
+33:30 long-term Vision are very slim like look
+33:33 
+
+33:33 if you look at SpaceX you know Elon
+33:35 
+
+33:35 started this with the long-term vision
+33:37 
+
+33:37 of establishing Humanity as a
+33:39 
+
+33:39 multi-planet species on Mars and he
+33:41 
+
+33:41 started SpaceX by addressing one
+33:43 
+
+33:43 particular just one little issue little
+33:45 
+
+33:45 major issue on that road map which is
+33:48 
+
+33:48 the um the space transportation system
+33:50 
+
+33:50 and
+33:52 
+
+33:52 um you know they've been they've been at
+33:53 
+
+33:53 this 20 years and they still have 30
+33:55 
+
+33:55 more years to go in their B hag and uh
+33:58 
+
+33:58 they've already had to expand to do
+33:60 
+
+34:00 starlink right to to add the
+34:03 
+
+34:03 communication to the to the stack
+34:05 
+
+34:05 um it's very difficult to have one
+34:07 
+
+34:07 company that can pull that off and to
+34:10 
+
+34:10 the extent that SpaceX let's say is the
+34:12 
+
+34:12 exception of the proves the rule there's
+34:13 
+
+34:13 only one Elon there's only one SpaceX so
+34:15 
+
+34:15 the odds of setting up let's say humans
+34:18 
+
+34:18 to Venus as one company that can
+34:20 
+
+34:20 actually achieve that long-term goal is
+34:22 
+
+34:22 is is pretty ludicrous I think so
+34:26 
+
+34:26 instead of one company doing that it was
+34:28 
+
+34:28 clear it was going to be a series of
+34:30 
+
+34:30 companies that are going to have to get
+34:32 
+
+34:32 there there are a lot of different
+34:34 
+
+34:34 issues different opportunities within
+34:37 
+
+34:37 the like you're saying within the
+34:38 
+
+34:38 technology stack
+34:40 
+
+34:40 um so one idea that I toyed with was to
+34:45 
+
+34:45 just
+34:46 
+
+34:46 um do what essentially what DSi did find
+34:48 
+
+34:48 one thing in the technology stack today
+34:51 
+
+34:51 start a company focused on that ride
+34:54 
+
+34:54 that one for three four five years and
+34:57 
+
+34:57 then move on to the next one and move on
+34:58 
+
+34:59 to the next one kind of do these in
+34:60 
+
+34:60 series
+35:01 
+
+35:01 um spend the next 20 or 30 years
+35:03 
+
+35:03 building different companies along that
+35:05 
+
+35:05 Tech stack and in that way they help
+35:07 
+
+35:07 Humanity become a multi-planet species
+35:09 
+
+35:09 in the Venetian atmosphere the problem
+35:12 
+
+35:12 that I had personally and that's
+35:13 
+
+35:13 perfectly viable path the problem that I
+35:15 
+
+35:15 had with that personally and you know
+35:16 
+
+35:16 this
+35:17 
+
+35:17 um because we're part conversations that
+35:20 
+
+35:20 how I've spent the last 20 years of my
+35:22 
+
+35:22 life you know I've spent the last 20
+35:23 
+
+35:23 years of my life doing startups in
+35:26 
+
+35:26 series and I didn't want to spend the
+35:28 
+
+35:28 next 20 years of my life continuing to
+35:30 
+
+35:30 do the same thing
+35:31 
+
+35:31 so I thought I I rather attack a lot of
+35:35 
+
+35:35 these different opportunities and gaps
+35:37 
+
+35:37 in the technology stack in parallel
+35:39 
+
+35:39 instead of in series
+35:40 
+
+35:40 and one way of doing that would be to
+35:45 
+
+35:45 for example create a venture fund that
+35:48 
+
+35:48 had this as the long-term investment
+35:49 
+
+35:49 thesis and you create a portfolio of
+35:51 
+
+35:51 companies all along that investment
+35:53 
+
+35:53 thesis and you and I know this from the
+35:56 
+
+35:56 discussions we had right when you were
+35:57 
+
+35:57 starting e2mc unlike you I'm not a fund
+36:00 
+
+36:00 manager right I'm not a money manager
+36:03 
+
+36:03 um and
+36:05 
+
+36:05 um and being launching a venture fund
+36:07 
+
+36:07 with this kind of investment thesis just
+36:09 
+
+36:09 wasn't in my wheelhouse it wasn't what I
+36:11 
+
+36:11 wanted to do I'm much more of a company
+36:14 
+
+36:14 Builder and that's when I kind of backed
+36:17 
+
+36:17 into this idea of Adventure studio and
+36:19 
+
+36:19 you and I have talked about this before
+36:21 
+
+36:21 you know different ideas of how to do a
+36:24 
+
+36:24 venture Studio what Adventure studio is
+36:26 
+
+36:26 how to distinguish Adventure Studio from
+36:29 
+
+36:29 an incubator an accelerator or Venture
+36:30 
+
+36:30 fund uh and even the different models
+36:33 
+
+36:33 within the Venture Studio but for me it
+36:35 
+
+36:35 seemed to fit my personality better it
+36:37 
+
+36:37 seemed to fit my experience better it
+36:40 
+
+36:40 seemed to fit my network of contacts
+36:43 
+
+36:43 better and when I brought in Holland as
+36:45 
+
+36:45 co-founder it seemed to fit his
+36:47 
+
+36:47 background and his personality better as
+36:49 
+
+36:49 well because that that was his
+36:50 
+
+36:50 background so
+36:52 
+
+36:52 um so that's kind of the approach we
+36:55 
+
+36:55 decided to take
+36:57 
+
+36:57 um and now I've been rambling and I just
+36:59 
+
+36:59 realized I forgot your original question
+37:01 
+
+37:01 so we're just we're just segwaying sort
+37:04 
+
+37:04 of like from the technology stack that's
+37:06 
+
+37:06 required to establish human presence
+37:09 
+
+37:09 individual atmosphere you know how do we
+37:12 
+
+37:12 translate this into business
+37:13 
+
+37:13 opportunities and I was I was suggesting
+37:15 
+
+37:15 some of the technology stack you know
+37:17 
+
+37:17 developing that it's probably business
+37:18 
+
+37:18 yeah okay yeah that's a good moment to
+37:20 
+
+37:20 talk about the business model and and
+37:22 
+
+37:22 yeah and so you're talking about the
+37:24 
+
+37:24 adventure study what I do think we
+37:26 
+
+37:26 should explain a little bit more is
+37:27 
+
+37:27 because you and I know what Venture
+37:29 
+
+37:29 studios are um if there's such a thing
+37:31 
+
+37:31 as a common definition that's a whole
+37:32 
+
+37:32 different question but yeah what is your
+37:34 
+
+37:34 definition of Adventure Studio
+37:36 
+
+37:36 oh I hadn't really thought of that I I
+37:39 
+
+37:39 it's one of these things where it's like
+37:41 
+
+37:41 I know it when I see it but um yeah in
+37:44 
+
+37:44 my mind and I'm used to describing it as
+37:46 
+
+37:46 a contrast like what it's not right it's
+37:49 
+
+37:49 not an accelerator it's not a incubator
+37:51 
+
+37:51 it's not a venture fund
+37:53 
+
+37:53 um I guess in my mind it is a small
+37:56 
+
+37:56 multiple multi-disciplinary team of
+38:00 
+
+38:00 entrepreneurial folks who come up with
+38:04 
+
+38:04 ideas uh business ideas or um and we'll
+38:08 
+
+38:08 talk about the sources for the business
+38:09 
+
+38:09 ideas in a second but come up with
+38:11 
+
+38:11 business ideas and run them through an
+38:13 
+
+38:13 incubation process basically where they
+38:16 
+
+38:16 vet the ideas
+38:17 
+
+38:17 and kind of create
+38:20 
+
+38:20 you know the equivalent of an MVP or
+38:22 
+
+38:22 minimum viable product and do all the
+38:25 
+
+38:25 steps that are necessary to vet an idea
+38:27 
+
+38:27 including customer Discovery market
+38:29 
+
+38:29 research all that stuff do a lot of the
+38:31 
+
+38:31 business planning do a lot of the
+38:33 
+
+38:33 financials and and get it to a point
+38:36 
+
+38:37 where it seems viable enough that it
+38:40 
+
+38:40 should
+38:41 
+
+38:41 uh be launched as its own Venture now
+38:44 
+
+38:44 the particular twist that I like that
+38:47 
+
+38:47 I've seen other Venture Studios do and
+38:49 
+
+38:50 this is what we're doing is at that
+38:52 
+
+38:52 point in the process the Venture Studio
+38:54 
+
+38:54 partners with a co-founder CEO an
+38:58 
+
+38:58 entrepreneurial co-founder CEO that you
+39:00 
+
+39:00 bring in give them let's say half the
+39:02 
+
+39:02 company and have them take it from there
+39:05 
+
+39:05 where you work together to launch the
+39:07 
+
+39:07 Venture and get it out the door
+39:10 
+
+39:10 um and so the at the the end goal is
+39:14 
+
+39:14 very I think the long-term end goal for
+39:16 
+
+39:17 adventure Studio looks a lot like a
+39:18 
+
+39:18 venture fund because you end up with a
+39:19 
+
+39:19 minority a portfolio of minority Equity
+39:22 
+
+39:22 stakes in in a diverse group of
+39:24 
+
+39:24 companies
+39:25 
+
+39:25 um that somehow follow your investment
+39:27 
+
+39:27 thesis I think you end up at the same
+39:30 
+
+39:30 place you end up with this portfolio the
+39:32 
+
+39:32 difference is how you get there I think
+39:33 
+
+39:33 a venture fund puts money into
+39:37 
+
+39:37 um into someone else's idea whereas
+39:40 
+
+39:40 Adventure studio uh is your idea and you
+39:43 
+
+39:43 bring in the co-founder CEO to kind of
+39:46 
+
+39:46 run it with you yeah so I can go in
+39:48 
+
+39:48 extremely early right so Venture funds I
+39:51 
+
+39:51 mean the earliest that would classify as
+39:53 
+
+39:53 a traditional Venture fund you would
+39:54 
+
+39:54 invest at a previous what do you call
+39:55 
+
+39:56 the pre-seed stage right but at a
+39:57 
+
+39:57 pre-seed stage there may not be a
+39:59 
+
+39:59 product yet but it certainly is a sort
+40:01 
+
+40:01 of idea from the outside and let's call
+40:04 
+
+40:04 it half a team or something like that
+40:05 
+
+40:05 what you're saying is you don't need any
+40:08 
+
+40:08 of that because you just come up with
+40:09 
+
+40:09 the idea videos internally and then if
+40:11 
+
+40:11 you think the ideas are past the first
+40:13 
+
+40:13 attack you'll you'll find the team
+40:15 
+
+40:15 around it
+40:16 
+
+40:16 yeah and I think that's why you know you
+40:18 
+
+40:18 and I even discuss when you're setting
+40:20 
+
+40:20 up b2mcs because z2mc does precede and
+40:23 
+
+40:23 Seed Investments
+40:24 
+
+40:24 you know as a as a fund management team
+40:27 
+
+40:27 e2mc has an investment thesis around
+40:29 
+
+40:29 different sectors and you know that
+40:32 
+
+40:32 there's going to be opportunities Market
+40:34 
+
+40:34 opportunities in the near term and let's
+40:36 
+
+40:36 say over the next five years in certain
+40:37 
+
+40:37 sectors and so you're actively looking
+40:40 
+
+40:40 for deal flow in those areas what's
+40:43 
+
+40:43 since we brought up the asteroid mining
+40:45 
+
+40:45 let's just use that as an example it's
+40:47 
+
+40:47 probably a bad example but let's say
+40:48 
+
+40:48 that asteroid mining was one of the
+40:49 
+
+40:49 areas that e2mc team thought there might
+40:51 
+
+40:51 be opportunities so you're looking and
+40:54 
+
+40:54 you're looking and you're looking and
+40:55 
+
+40:55 you're waiting for an entrepreneur to
+40:56 
+
+40:56 bring you an idea and then to put that
+40:59 
+
+40:59 into a 2mc's portfolio you have to have
+41:01 
+
+41:01 the right idea with the right team the
+41:04 
+
+41:04 right technology at the right time uh
+41:07 
+
+41:07 looking for the right amount of money
+41:08 
+
+41:08 that fits the investment thesis for e2mc
+41:11 
+
+41:11 and the odds of that happening may or
+41:13 
+
+41:13 may not be good I don't know but the
+41:15 
+
+41:15 management team the fund management team
+41:16 
+
+41:16 over time will identify we'll come up
+41:19 
+
+41:19 with gaps we'll realize hey there's an
+41:21 
+
+41:21 opportunity let's say in Asteroid Mining
+41:22 
+
+41:22 and there are no good companies out
+41:24 
+
+41:24 there see this was a bad idea because
+41:25 
+
+41:25 there are good companies out there now
+41:27 
+
+41:27 but but you know the team will identify
+41:29 
+
+41:29 gaps and after a while it's like well do
+41:31 
+
+41:31 we believe in this Gap enough that
+41:34 
+
+41:34 um maybe we start our own company in in
+41:36 
+
+41:36 that area and that's
+41:40 
+
+41:40 um in part I know uh inherent in
+41:41 
+
+41:41 utomsey's culture we've seen it for
+41:43 
+
+41:43 example Founders fund they've they've
+41:45 
+
+41:45 incubated at least three of their own
+41:48 
+
+41:48 Ventures where they saw an opportunity
+41:49 
+
+41:49 but there weren't any good deals to
+41:51 
+
+41:51 invest in so they decided to including a
+41:53 
+
+41:53 space company yeah including a space
+41:55 
+
+41:56 company yeah Barta
+41:58 
+
+41:58 um and dalian's been on this podcast as
+41:60 
+
+41:60 well right so correct um so I think the
+42:03 
+
+42:03 Venture Studio model just kind of uh
+42:05 
+
+42:05 takes that as its core is let's let's
+42:08 
+
+42:08 let's look kind of like the fund
+42:10 
+
+42:11 management team let's look for
+42:12 
+
+42:12 opportunities that fit our investment
+42:13 
+
+42:13 pieces where there is a gap where we
+42:15 
+
+42:15 know there's nobody doing this or
+42:17 
+
+42:17 there's nobody doing it right or doesn't
+42:18 
+
+42:18 have the right team or doesn't have the
+42:20 
+
+42:20 right approach right technology and
+42:23 
+
+42:23 um and let's start our own let's see if
+42:25 
+
+42:25 it makes sense for us to start our own
+42:26 
+
+42:26 and um and then we and then the key to
+42:30 
+
+42:30 success is having a a network of
+42:33 
+
+42:33 qualified experienced entrepreneurial
+42:35 
+
+42:35 CEOs that are looking for their next gig
+42:38 
+
+42:38 where they can come in and kind of take
+42:41 
+
+42:41 a half-baked idea and make it their own
+42:43 
+
+42:43 and and launch it and as you said at the
+42:47 
+
+42:47 beginning of this conversation by the
+42:48 
+
+42:48 way there is no Universal definition for
+42:50 
+
+42:50 Venture Studio I think this is just my
+42:52 
+
+42:52 thought on it you've got your own
+42:53 
+
+42:53 thoughts and so do you think the space
+42:57 
+
+42:57 sector because certain industries can be
+42:59 
+
+42:59 more I'm going to say this
+43:01 
+
+43:01 um more amenable given the state the
+43:04 
+
+43:04 industry is in or the state of its
+43:06 
+
+43:06 development to having Venture Studios
+43:08 
+
+43:08 they're not right so
+43:10 
+
+43:10 part of me and I don't think I have a
+43:12 
+
+43:12 final opinion on that so I'd like to
+43:14 
+
+43:14 hear yours so part of my thing is the
+43:16 
+
+43:16 space set and you notice the space
+43:17 
+
+43:17 sector is is an agreed moment driving
+43:20 
+
+43:20 Adventure Studios because it's still the
+43:23 
+
+43:23 com the latest iteration of the
+43:25 
+
+43:25 commercial space sector is still so
+43:27 
+
+43:27 early on that there are just many
+43:30 
+
+43:30 instances where no team is covering a
+43:33 
+
+43:33 certain opportunity even if the
+43:34 
+
+43:34 opportunity is very big and we could go
+43:36 
+
+43:36 into specific examples and you know we
+43:38 
+
+43:38 have some at e2mc as well but we
+43:40 
+
+43:40 probably don't have any time to no time
+43:42 
+
+43:42 to do that so that's the positive side
+43:44 
+
+43:44 and that's of course similar to you know
+43:46 
+
+43:46 sometimes we and other people make this
+43:48 
+
+43:48 cliche comparison between where the
+43:50 
+
+43:50 space sector is right now and say well
+43:51 
+
+43:51 it's kind of similar where the internet
+43:52 
+
+43:52 was in the sort of mid 90s and of course
+43:56 
+
+43:56 that is when you had sort of the the
+43:58 
+
+43:58 some famous internet related Adventure
+43:60 
+
+43:60 Studios right like um idea lab I think
+44:02 
+
+44:02 is one example so that's the sort of a
+44:04 
+
+44:04 pro argument and at heart that's the one
+44:07 
+
+44:07 I actually believe in now if I had to
+44:08 
+
+44:08 force myself to come up with like
+44:09 
+
+44:09 counter arguments and for example
+44:11 
+
+44:11 something you just said sort of like one
+44:12 
+
+44:12 key aspect here is to find a team right
+44:16 
+
+44:16 and God we still seem in many ways so
+44:18 
+
+44:18 constrained on teams for just team
+44:22 
+
+44:22 members
+44:23 
+
+44:23 um for space companies so two things
+44:25 
+
+44:25 it's good that you brought up uh idea
+44:27 
+
+44:27 lab because I was gonna use that as an
+44:29 
+
+44:29 example
+44:30 
+
+44:30 um I think from a timing perspective
+44:33 
+
+44:33 um and you and I have talked about this
+44:35 
+
+44:35 so I know we're aligned on this uh I do
+44:37 
+
+44:37 think that the the space industry is
+44:39 
+
+44:39 exactly where the internet was in the
+44:40 
+
+44:40 back of the mid to late 90s
+44:43 
+
+44:43 um also unlike this unlike the internet
+44:47 
+
+44:47 world in the software world I think
+44:49 
+
+44:49 space is much more specialized much more
+44:52 
+
+44:52 like let's say pharmaceutical industry
+44:54 
+
+44:54 where it requires much more specialized
+44:57 
+
+44:57 expertise
+44:59 
+
+44:59 um so just like I still believe that the
+45:03 
+
+45:03 Space Industries humanity is going to
+45:05 
+
+45:05 need the space industry to have let's
+45:07 
+
+45:07 say a thousand space focused Venture
+45:09 
+
+45:09 funds like b2mc
+45:12 
+
+45:12 um I I think humanity is going to need
+45:14 
+
+45:14 at least a thousands Facebook as Venture
+45:17 
+
+45:17 Studios to do this kind of work all over
+45:19 
+
+45:19 the world
+45:20 
+
+45:20 um and as of right now I think you and I
+45:22 
+
+45:22 were talking before we started recording
+45:23 
+
+45:23 that uh I'm only aware of three of us
+45:26 
+
+45:26 that are out there doing this right now
+45:28 
+
+45:28 um but you know we need a thousand of us
+45:30 
+
+45:30 out there doing this uh cranking out two
+45:32 
+
+45:32 three five new Ventures a year
+45:35 
+
+45:35 um if we're going to achieve some of
+45:37 
+
+45:37 these long-term visions that you and I
+45:40 
+
+45:40 are Elon have
+45:42 
+
+45:42 um and and I think it is specialized
+45:44 
+
+45:44 enough that it requires that kind of
+45:46 
+
+45:46 expertise now that said to your last
+45:49 
+
+45:49 Point
+45:50 
+
+45:50 um I think the key is having experienced
+45:53 
+
+45:53 entrepreneurial CEOs I don't think they
+45:56 
+
+45:56 necessarily have to be experienced space
+45:59 
+
+45:59 entrepreneur CEOs yeah um and I think
+46:02 
+
+46:02 there are plenty of those folks around
+46:04 
+
+46:05 there are a lot of experienced CEOs out
+46:07 
+
+46:07 there who've had success in other
+46:08 
+
+46:08 Industries and and one of the things
+46:10 
+
+46:10 that they have a passion for space they
+46:12 
+
+46:12 want to do something in space but space
+46:13 
+
+46:14 to them is like this part in the pun uh
+46:16 
+
+46:16 this black hole you know that they or a
+46:18 
+
+46:18 black box they don't understand but if
+46:20 
+
+46:20 they have a team that's already vetted
+46:21 
+
+46:21 an experienced qualified team that knows
+46:24 
+
+46:24 space that's already vetted an idea
+46:25 
+
+46:25 that's gotten it to the point where it's
+46:27 
+
+46:27 ready to be launched
+46:29 
+
+46:29 um and they can partner with them and
+46:31 
+
+46:31 come in as a partner and and and launch
+46:33 
+
+46:33 this Venture
+46:35 
+
+46:35 um I think there are plenty of
+46:36 
+
+46:36 experienced CEOs out there too
+46:37 
+
+46:37 especially if you're you're looking
+46:39 
+
+46:39 around the world there's just so many of
+46:41 
+
+46:41 them good stuff and and of course any
+46:43 
+
+46:43 sort of entrepreneurial CEOs who are
+46:45 
+
+46:45 listening who may not be from the space
+46:47 
+
+46:47 sector yet but uh fairly curious about
+46:49 
+
+46:49 space and that's why they're listening
+46:51 
+
+46:51 to this this episode that should be a
+46:53 
+
+46:53 positive message for you that there
+46:54 
+
+46:54 there's probably a place for you where
+46:55 
+
+46:55 you can be very helpful and add value so
+46:58 
+
+46:58 again we have like a few minutes left
+46:59 
+
+46:59 really um so I just wanted to check sort
+47:01 
+
+47:01 of the whole overall project you know
+47:02 
+
+47:02 sort of very briefly what's the current
+47:04 
+
+47:04 status what are the next steps um is
+47:06 
+
+47:06 there any way for listeners to get
+47:07 
+
+47:07 involved oh yeah great question um so so
+47:10 
+
+47:10 we've kind of been incubating our
+47:12 
+
+47:12 Venture studio so we've been incubating
+47:14 
+
+47:14 the incubator uh for probably three
+47:17 
+
+47:17 years or so we've been going slow like I
+47:19 
+
+47:19 mentioned at the beginning we've kind of
+47:20 
+
+47:20 been in semi-stealth mode we've got
+47:22 
+
+47:22 about 30 people
+47:23 
+
+47:23 uh working on this spread out between
+47:26 
+
+47:26 Europe and the US uh we're in the
+47:29 
+
+47:29 process of launching our first three
+47:31 
+
+47:31 Ventures over the next three over the
+47:34 
+
+47:34 next 12 months those are all still in
+47:36 
+
+47:36 stealth mode so I can't really talk
+47:38 
+
+47:38 about them now but the first one will
+47:40 
+
+47:40 probably launch by September and then
+47:42 
+
+47:42 we've got two back to back after that
+47:45 
+
+47:45 and then
+47:48 
+
+47:48 um next year once we get those three out
+47:50 
+
+47:50 the door then
+47:52 
+
+47:52 um along the way we've been honing our
+47:54 
+
+47:54 process and systems and stuff like that
+47:56 
+
+47:56 we'll really launch operations probably
+47:58 
+
+47:58 this time next year maybe end of next
+48:00 
+
+48:00 year and for that as with any other
+48:04 
+
+48:04 startup I'm currently out in the world
+48:06 
+
+48:06 raising money for this uh to get it to
+48:09 
+
+48:09 the next level so as far as getting
+48:12 
+
+48:12 involved anybody who's listening who's
+48:14 
+
+48:14 involved with space and has ideas for
+48:17 
+
+48:17 um for new space Ventures especially if
+48:20 
+
+48:20 they're interested in Venus or have a
+48:21 
+
+48:21 tie-in to Venus should feel free to
+48:23 
+
+48:23 reach out anyone as you just mentioned
+48:25 
+
+48:25 who's an experienced CEO from another
+48:27 
+
+48:27 industry and is looking to start
+48:29 
+
+48:29 something in the space industry should
+48:31 
+
+48:31 certainly reach out and I'll connect you
+48:33 
+
+48:33 with the folks on our team who are
+48:35 
+
+48:35 working on that part and then obviously
+48:37 
+
+48:37 anyone who's listening who's an investor
+48:39 
+
+48:39 should feel free to reach out as well
+48:42 
+
+48:42 um oh and by the way um and not just
+48:44 
+
+48:44 CEOs also board members we need board
+48:45 
+
+48:45 members for our portfolio companies as
+48:48 
+
+48:48 well and you just reminded me that for
+48:50 
+
+48:50 full transparency and disclosure I am a
+48:52 
+
+48:52 board member of the holding company just
+48:55 
+
+48:55 so I say that at some point in time
+48:57 
+
+48:57 again last last question and actually do
+48:60 
+
+48:60 a repeat guest so I I'm pretty sure I
+49:02 
+
+49:02 asked you last time already about
+49:03 
+
+49:03 science fiction and what your favorite
+49:04 
+
+49:04 science fiction is which is always my
+49:06 
+
+49:06 last question so you're probably on
+49:07 
+
+49:07 record already so this is just your
+49:09 
+
+49:09 chance if you this any sort of like one
+49:11 
+
+49:11 or two works that come to your mind you
+49:13 
+
+49:13 want to add especially of course if
+49:14 
+
+49:14 there's any
+49:15 
+
+49:15 Venus referenced um I can't think of any
+49:18 
+
+49:18 right now my biggest sci-fi Venus
+49:19 
+
+49:19 reference is uh you know one of my
+49:22 
+
+49:22 favorite shows is the expanse on TV and
+49:23 
+
+49:23 at some point in time they they crash
+49:25 
+
+49:25 the entire Heroes Euros asteroid into to
+49:28 
+
+49:28 Venus
+49:30 
+
+49:30 uh well I can't remember what I answered
+49:32 
+
+49:32 last time I was on but uh what I was
+49:34 
+
+49:34 gonna say was the expanse
+49:37 
+
+49:37 um and and not just because of the Venus
+49:39 
+
+49:39 thing I think it's because one of the
+49:41 
+
+49:41 questions I get a lot is why do all the
+49:43 
+
+49:43 rich people on Earth want to leave the
+49:45 
+
+49:45 planet and the funny thing is the
+49:48 
+
+49:48 reality of it is I don't think any of
+49:50 
+
+49:50 the rich people are going to be leaving
+49:51 
+
+49:51 the planet I think I think the kinds of
+49:53 
+
+49:53 people that are going to be going into
+49:55 
+
+49:55 space it's such a harsh environment are
+49:57 
+
+49:57 going to be people that are looking for
+49:58 
+
+49:58 a better life than what they have here
+50:00 
+
+50:00 on Earth at least initially and and I
+50:04 
+
+50:04 think the expanse did a great job of of
+50:06 
+
+50:06 kind of showing the grittier side of
+50:09 
+
+50:09 what the early days of humanity as a
+50:12 
+
+50:12 multi-planet species may end up looking
+50:14 
+
+50:14 like that makes a lot of sense I mean
+50:16 
+
+50:16 that's what historically happened on
+50:17 
+
+50:17 Friday people leaving sort of like major
+50:19 
+
+50:19 European cities to go to what's not the
+50:21 
+
+50:21 us or Australia exactly for certain
+50:23 
+
+50:23 reasons great Campbell fantastic hearing
+50:25 
+
+50:25 about humans to Venus this was your
+50:27 
+
+50:27 second time you know I hope this is
+50:28 
+
+50:28 going to go so well I'm really excited
+50:29 
+
+50:29 about this project that you know we're
+50:31 
+
+50:31 going to have you on a third time or
+50:32 
+
+50:32 even more um in I don't know maybe a
+50:34 
+
+50:34 couple of years or so on we'll hear
+50:35 
+
+50:35 about all of the progress so thank you
+50:37 
+
+50:37 very much for coming on well thanks for
+50:39 
+
+50:39 having me and hopefully what you'll have
+50:40 
+
+50:40 on is the CEOs of our portfolio company
+50:43 
+
+50:43 since they start launching over the next
+50:45 
+
+50:45 sounds good we'll do that thanks great
+50:47 
+
+50:47 thanks
+50:48 
+
+50:48 well that's it for another nominal
+50:51 
+
+50:51 episode of the space business podcast if
+50:54 
+
+50:54 you like this podcast please consider
+50:55 
+
+50:55 giving it a 5 star rating on your
+50:57 
+
+50:57 favorite podcast platform such as iTunes
+50:60 
+
+50:60 you can follow us on Twitter at podcast
+51:02 
+
+51:02 underscore space
+51:05 
+
+51:05 and consider supporting us at
+51:08 
+
+51:08 www.patreon.com forward slash space
+51:11 
+
+51:11 business podcast if the podcast got you
+51:14 
+
+51:14 interested in learning more about the
+51:16 
+
+51:16 business opportunities in the space
+51:18 
+
+51:18 economy check out my new online course
+51:20 
+
+51:20 on Space entrepreneurship on udemy.com
+51:23 
+
+51:23 the link is in the episode description
+51:25 
+
+51:25 lastly if you have any feedback
+51:28 
+
+51:28 including ideas for guests and that may
+51:31 
+
+51:31 include yourself if you have an exciting
+51:33 
+
+51:33 Space story to tell or interested in
+51:35 
+
+51:35 being a sponsor drop us an email at
+51:37 
+
+51:37 spacebusinesspodcast gmail.com I look
+51:40 
+
+51:40 forward to seeing you for the next
+51:41 
+
+51:41 episode

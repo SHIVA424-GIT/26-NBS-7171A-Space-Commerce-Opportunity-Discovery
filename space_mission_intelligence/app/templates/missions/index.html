@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+{% block title %}Mission Explorer | SpaceIntel{% endblock %}
+{% block content %}
+<div class="page-heading">
+  <p class="eyebrow">DATA EXPLORER</p>
+  <h1>Mission records</h1>
+  <p class="muted">Search and filter records stored in the local SQLite database.</p>
+</div>
+
+<!-- Rendering the search and filter form -->
+<form class="filter-panel" method="get">
+  <input name="q" value="{{ filters.q }}" placeholder="Search mission, country or launch site">
+  <select name="country">
+    <option value="">All countries</option>
+    {% for v in options.country %}<option value="{{ v }}" {% if filters.country == v %}selected{% endif %}>{{ v }}</option>{% endfor %}
+  </select>
+  <select name="mission_type">
+    <option value="">All mission types</option>
+    {% for v in options.mission_type %}<option value="{{ v }}" {% if filters.mission_type == v %}selected{% endif %}>{{ v }}</option>{% endfor %}
+  </select>
+  <select name="satellite_type">
+    <option value="">All satellite types</option>
+    {% for v in options.satellite_type %}<option value="{{ v }}" {% if filters.satellite_type == v %}selected{% endif %}>{{ v }}</option>{% endfor %}
+  </select>
+  <select name="technology_used">
+    <option value="">All technologies</option>
+    {% for v in options.technology_used %}<option value="{{ v }}" {% if filters.technology_used == v %}selected{% endif %}>{{ v }}</option>{% endfor %}
+  </select>
+  <input name="year" type="number" min="1900" max="2100" value="{{ filters.year }}" placeholder="Year">
+  <button class="button" type="submit"><i class="fa-solid fa-filter"></i> Apply filters</button>
+  <a class="button secondary" href="{{ url_for('missions.index') }}"><i class="fa-solid fa-rotate-left"></i> Reset</a>
+</form>
+
+<div class="table-tools">
+  <span><span class="pill">{{ total }}</span> matching records</span>
+  <a class="button secondary" href="{{ url_for('missions.export_csv') }}"><i class="fa-solid fa-download"></i> Export CSV</a>
+</div>
+
+<!-- Rendering the results table -->
+<section class="panel table-wrap">
+  <table>
+    <thead>
+      <tr><th>Year</th><th>Mission</th><th>Country</th><th>Type</th><th>Satellite</th><th>Technology</th><th>Success</th><th></th></tr>
+    </thead>
+    <tbody>
+      {% for m in missions %}
+      <tr>
+        <td>{{ m.year }}</td>
+        <td><strong>{{ m.mission_name }}</strong></td>
+        <td>{{ m.country }}</td>
+        <td><span class="tag">{{ m.mission_type }}</span></td>
+        <td>{{ m.satellite_type }}</td>
+        <td>{{ m.technology_used }}</td>
+        <td>{% if m.success_rate is not none %}<span class="pill {% if m.success_rate < 50 %}low{% elif m.success_rate < 80 %}warn{% endif %}">{{ m.success_rate }}%</span>{% else %}—{% endif %}</td>
+        <td><a href="{{ url_for('missions.detail', mission_id=m.mission_id) }}">View <i class="fa-solid fa-arrow-right"></i></a></td>
+      </tr>
+      {% else %}
+      <tr><td colspan="8">No matching records found.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+
+<!-- Rendering the pagination controls -->
+<div class="pagination">
+  {% if page > 1 %}<a href="{{ url_for('missions.index', page=page-1, **filters) }}"><i class="fa-solid fa-arrow-left"></i> Previous</a>{% endif %}
+  <span>Page {{ page }} of {{ pages }}</span>
+  {% if page < pages %}<a href="{{ url_for('missions.index', page=page+1, **filters) }}">Next <i class="fa-solid fa-arrow-right"></i></a>{% endif %}
+</div>
+{% endblock %}

@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% block title %}Opportunities | SpaceIntel{% endblock %}
+{% block content %}
+<div class="page-heading">
+  <p class="eyebrow">DECISION SUPPORT</p>
+  <h1>Commercial opportunity screening</h1>
+  <p class="muted">A transparent first-pass prioritisation of patterns in the supplied mission data.</p>
+</div>
+
+<div class="notice">
+  <i class="fa-solid fa-triangle-exclamation"></i> <strong>Interpretation warning:</strong> This score is a descriptive screening heuristic. It does not measure market demand, profitability, customer willingness to pay, regulatory feasibility or investment return. Validate each hypothesis through interviews and independent market evidence.
+</div>
+
+<!-- Rendering the technology scoring table -->
+<section class="panel table-wrap">
+  <h2>Technology screening indicators</h2>
+  <p class="small-note">Score = 40% relative frequency indicator + 60% reported average success rate. Frequency is normalised against the technologies in this dataset.</p>
+  <table>
+    <thead>
+      <tr><th>Technology</th><th>Records</th><th>Avg. success</th><th>Avg. budget (USD B)</th><th>Screening score</th></tr>
+    </thead>
+    <tbody>
+      {% for x in scored %}
+      <tr>
+        <td><strong>{{ x.name }}</strong></td>
+        <td>{{ x.missions }}</td>
+        <td>{{ x.avg_success if x.avg_success is not none else "—" }}{% if x.avg_success is not none %}%{% endif %}</td>
+        <td>{{ x.avg_budget if x.avg_budget is not none else "—" }}</td>
+        <td class="score-cell">
+          <strong>{{ x.score }}/100</strong>
+          <div class="track"><i style="width:{{ x.score }}%"></i></div>
+        </td>
+      </tr>
+      {% else %}
+      <tr><td colspan="5">No technology data available.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+
+<div class="two-col">
+  <section class="panel">
+    <h2>Mission-type patterns</h2>
+    {% for x in data.mission_types %}
+    <div class="list-row"><span>{{ x.name }}</span><strong>{{ x.missions }} records</strong></div>
+    {% else %}<p>No data</p>{% endfor %}
+  </section>
+  <section class="panel">
+    <h2>Environmental-impact distribution</h2>
+    {% for x in data.impact %}
+    <div class="list-row"><span>{{ x.name }}</span><strong>{{ x.missions }} records</strong></div>
+    {% else %}<p>No data</p>{% endfor %}
+  </section>
+</div>
+
+<div class="panel">
+  <h2>How to turn patterns into business hypotheses</h2>
+  <ol class="recommendation-list">
+    <li><strong>Identify a recurring operational pattern.</strong> Use mission frequency, technology and duration to describe what the dataset records.</li>
+    <li><strong>Find a customer problem.</strong> Use interview evidence to establish whether operators experience a relevant cost, reliability, data or coordination problem.</li>
+    <li><strong>Test commercial feasibility.</strong> Research buyers, procurement constraints, competing services, regulation and willingness to pay.</li>
+    <li><strong>Prioritise transparently.</strong> Record evidence, assumptions, uncertainty and the next validation action for each opportunity.</li>
+  </ol>
+</div>
+{% endblock %}

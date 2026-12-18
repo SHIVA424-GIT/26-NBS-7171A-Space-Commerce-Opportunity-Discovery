@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+{% block title %}Analysis | SpaceIntel{% endblock %}
+{% block content %}
+<div class="page-heading">
+  <p class="eyebrow">ANALYTICS</p>
+  <h1>Mission patterns and comparisons</h1>
+  <p class="muted">Descriptive analysis of the dataset fields.</p>
+</div>
+
+<div class="two-col">
+  <!-- Rendering mission type distribution -->
+  <section class="panel">
+    <h2 class="icon-title"><i class="fa-solid fa-satellite"></i> Mission types</h2>
+    {% for x in mission_types %}
+    <div class="metric-row">
+      <div><span>{{ x.category }}</span><b>{{ x.total }}</b></div>
+      <div class="track"><i style="width:{{ (x.total / (summary.total_missions or 1) * 100)|round(1) }}%"></i></div>
+    </div>
+    {% else %}<p>No data</p>{% endfor %}
+  </section>
+
+  <!-- Rendering technology distribution -->
+  <section class="panel">
+    <h2 class="icon-title"><i class="fa-solid fa-gears"></i> Technology categories</h2>
+    {% for x in technologies %}
+    <div class="metric-row">
+      <div><span>{{ x.category }}</span><b>{{ x.total }}</b></div>
+      <div class="track"><i style="width:{{ (x.total / (summary.total_missions or 1) * 100)|round(1) }}%"></i></div>
+    </div>
+    {% else %}<p>No data</p>{% endfor %}
+  </section>
+
+  <!-- Rendering environmental impact distribution -->
+  <section class="panel">
+    <h2 class="icon-title"><i class="fa-solid fa-leaf"></i> Environmental impact labels</h2>
+    {% for x in impacts %}
+    <div class="metric-row">
+      <div><span>{{ x.category }}</span><b>{{ x.total }}</b></div>
+      <div class="track"><i style="width:{{ (x.total / (summary.total_missions or 1) * 100)|round(1) }}%"></i></div>
+    </div>
+    {% else %}<p>No data</p>{% endfor %}
+  </section>
+
+  <!-- Rendering yearly counts -->
+  <section class="panel">
+    <h2 class="icon-title"><i class="fa-solid fa-calendar-days"></i> Annual mission counts</h2>
+    <div class="scroll-list">
+      {% for x in yearly|reverse %}
+      <div class="list-row"><span>{{ x.year }}</span><strong>{{ x.mission_count }}</strong></div>
+      {% else %}<p>No data</p>{% endfor %}
+    </div>
+  </section>
+</div>
+{% endblock %}

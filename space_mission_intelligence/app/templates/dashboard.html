@@ -1,0 +1,109 @@
+{% extends "base.html" %}
+{% block title %}Dashboard | SpaceIntel{% endblock %}
+{% block content %}
+
+<!-- Rendering the hero section -->
+<section class="hero">
+  <div>
+    <p class="eyebrow">COMMERCIAL SPACE SECTOR · DATA INTELLIGENCE</p>
+    <h1>Mission intelligence<br><span>for better decisions.</span></h1>
+    <p class="muted">Explore mission activity, reported budgets, technologies and collaboration patterns.</p>
+    <div class="hero-actions">
+      <a class="button" href="{{ url_for('missions.index') }}"><i class="fa-solid fa-satellite-dish"></i> Explore missions</a>
+      <a class="button secondary" href="{{ url_for('analysis.index') }}"><i class="fa-solid fa-chart-line"></i> View analysis</a>
+    </div>
+  </div>
+  <div class="hero-mark"><i class="fa-solid fa-user-astronaut"></i></div>
+</section>
+
+{% if not summary.total_missions %}
+<div class="notice">
+  <i class="fa-solid fa-triangle-exclamation"></i>
+  The database contains no mission records. Place the source CSV in <code>data/raw/global_space_exploration.csv</code> and run the ingestion command.
+</div>
+{% endif %}
+
+<!-- Rendering the KPI cards -->
+<div class="kpi-grid">
+  <div class="kpi">
+    <div class="kpi-top"><span>Total missions</span><div class="kpi-icon"><i class="fa-solid fa-rocket"></i></div></div>
+    <strong>{{ "{:,}".format(summary.total_missions or 0) }}</strong>
+  </div>
+  <div class="kpi">
+    <div class="kpi-top"><span>Countries represented</span><div class="kpi-icon"><i class="fa-solid fa-earth-americas"></i></div></div>
+    <strong>{{ summary.countries or 0 }}</strong>
+  </div>
+  <div class="kpi">
+    <div class="kpi-top"><span>Average reported success</span><div class="kpi-icon"><i class="fa-solid fa-circle-check"></i></div></div>
+    <strong>{{ (summary.avg_success or 0)|round(1) }}%</strong>
+  </div>
+  <div class="kpi">
+    <div class="kpi-top"><span>Average reported budget</span><div class="kpi-icon"><i class="fa-solid fa-sack-dollar"></i></div></div>
+    <strong>${{ summary.avg_budget or 0 }}B</strong>
+  </div>
+</div>
+
+<!-- Rendering the yearly activity chart -->
+<div class="section-head">
+  <div>
+    <p class="eyebrow">OVERVIEW</p>
+    <h2 class="icon-title"><i class="fa-solid fa-chart-column"></i> Mission activity over time</h2>
+  </div>
+  <a class="text-link" href="{{ url_for('analysis.index') }}">Full analysis <i class="fa-solid fa-arrow-right"></i></a>
+</div>
+<section class="panel">
+  {% set max_count = (yearly|map(attribute='mission_count')|max) if yearly else 1 %}
+  <div class="bar-chart">
+    {% for item in yearly %}
+    <div class="bar-column" title="{{ item.year }}: {{ item.mission_count }} missions">
+      <div class="bar-value">{{ item.mission_count }}</div>
+      <div class="bar" style="height:{{ (item.mission_count / max_count * 180)|int }}px"></div>
+      <span>{{ item.year }}</span>
+    </div>
+    {% endfor %}
+  </div>
+  {% if not yearly %}<p class="muted">No annual records available.</p>{% endif %}
+</section>
+
+<!-- Rendering the countries table and technology distribution -->
+<div class="two-col">
+  <section class="panel">
+    <div class="section-head">
+      <h2 class="icon-title"><i class="fa-solid fa-flag"></i> Leading countries</h2>
+      <a href="{{ url_for('missions.index') }}">Explore <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>#</th><th>Country</th><th>Missions</th><th>Avg. success</th></tr></thead>
+        <tbody>
+          {% for c in countries %}
+          <tr>
+            <td><span class="rank">{{ loop.index }}</span></td>
+            <td><strong>{{ c.country }}</strong></td>
+            <td>{{ c.mission_count }}</td>
+            <td>{% if c.avg_success %}<span class="pill {% if c.avg_success < 50 %}low{% elif c.avg_success < 80 %}warn{% endif %}">{{ c.avg_success }}%</span>{% else %}—{% endif %}</td>
+          </tr>
+          {% else %}
+          <tr><td colspan="4">No data</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2 class="icon-title"><i class="fa-solid fa-microchip"></i> Technology distribution</h2>
+    {% set tech_total = categories.technologies|map(attribute='total')|sum %}
+    {% for item in categories.technologies %}
+    <div class="metric-row">
+      <div><span>{{ item.category }}</span><b>{{ item.total }}</b></div>
+      <div class="track"><i style="width:{{ (item.total / (tech_total or 1) * 100)|round(1) }}%"></i></div>
+    </div>
+    {% else %}
+    <p class="muted">No technology records available.</p>
+    {% endfor %}
+  </section>
+</div>
+
+<p class="small-note"><i class="fa-solid fa-circle-info"></i> All metrics describe the supplied dataset. They should not be interpreted as independently verified industry statistics.</p>
+{% endblock %}

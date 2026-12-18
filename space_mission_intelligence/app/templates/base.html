@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Space Mission Intelligence{% endblock %}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <!-- Loading Font Awesome icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="{{ url_for('main.dashboard') }}"><i class="fa-solid fa-satellite"></i> SPACE<span>INTEL</span></a>
+  <nav>
+    <a href="{{ url_for('main.dashboard') }}"><i class="fa-solid fa-gauge-high"></i> Dashboard</a>
+    <a href="{{ url_for('missions.index') }}"><i class="fa-solid fa-rocket"></i> Missions</a>
+    <a href="{{ url_for('analysis.index') }}"><i class="fa-solid fa-chart-pie"></i> Analysis</a>
+    <a href="{{ url_for('opportunities.index') }}"><i class="fa-solid fa-lightbulb"></i> Opportunities</a>
+  </nav>
+</header>
+<main class="container">
+  {% block content %}{% endblock %}
+</main>
+<footer>Space Mission Intelligence · Academic decision-support prototype · Dataset limitations apply</footer>
+</body>
+</html>

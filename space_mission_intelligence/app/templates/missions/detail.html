@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}{{ mission.mission_name }} | SpaceIntel{% endblock %}
+{% block content %}
+<div class="page-heading">
+  <p class="eyebrow">MISSION RECORD · #{{ mission.mission_id }}</p>
+  <h1>{{ mission.mission_name }}</h1>
+  <p class="muted">{{ mission.country }} · {{ mission.year }}</p>
+  <div class="detail-hero">
+    {% if mission.mission_type %}<span class="tag">{{ mission.mission_type }}</span>{% endif %}
+    {% if mission.technology_used %}<span class="tag">{{ mission.technology_used }}</span>{% endif %}
+    {% if mission.success_rate is number %}<span class="pill {% if mission.success_rate < 50 %}low{% elif mission.success_rate < 80 %}warn{% endif %}">{{ mission.success_rate }}% reported success</span>{% endif %}
+  </div>
+</div>
+
+<!-- Rendering the mission fields as cards -->
+<section class="panel detail-grid">
+  {% for label, value in [("Mission type",mission.mission_type),("Launch site",mission.launch_site),("Satellite type",mission.satellite_type),("Reported budget (USD billion)",mission.budget_billion_usd),("Reported success rate",mission.success_rate),("Technology",mission.technology_used),("Environmental impact",mission.environmental_impact),("Collaborating countries",mission.collaborating_countries),("Duration (days)",mission.duration_days)] %}
+  <div class="detail-card">
+    <span>{{ label }}</span>
+    <strong>{{ value if value is not none and value != "" else "Not supplied" }}</strong>
+  </div>
+  {% endfor %}
+</section>
+
+<a class="text-link back-link" href="{{ url_for('missions.index') }}"><i class="fa-solid fa-arrow-left"></i> Back to missions</a>
+{% endblock %}
