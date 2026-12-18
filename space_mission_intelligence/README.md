@@ -180,16 +180,3 @@ space_mission_intelligence/
 └── run.py
 ```
 
-## 9. Evidence for the assessment
-
-Capture evidence of:
-1. source file and provenance/licence;
-2. preprocessing terminal output and quality report;
-3. SQLite row count, schema and integrity check;
-4. dashboard and filtered mission search;
-5. analysis and opportunity screening pages;
-6. automated test results;
-7. successful Docker build and container run;
-8. clean build instructions in this README.
-
-Record your final Git commit hash and repository URL in the submission. Add the module leader as a collaborator if required by the brief.
